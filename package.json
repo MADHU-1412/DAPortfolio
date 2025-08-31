@@ -1,0 +1,64 @@
+{
+  "name": "portfolio-da-website",
+  "version": "1.0.0",
+  "description": "A pixel-perfect, responsive website that replicates the Portfolio DA Figma design exactly",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8000 --open=/",
+    "dev": "live-server --port=8000 --open=/ --watch=.",
+    "build": "echo 'No build process needed for static HTML/CSS/JS'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'",
+    "format": "prettier --write '**/*.{html,css,js,md}'",
+    "serve": "python -m http.server 8000",
+    "serve-php": "php -S localhost:8000"
+  },
+  "keywords": [
+    "portfolio",
+    "data-analyst",
+    "responsive",
+    "figma",
+    "html",
+    "css",
+    "javascript",
+    "web-design",
+    "portfolio-website"
+  ],
+  "author": "Portfolio DA Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfolio-da-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/portfolio-da-website/issues"
+  },
+  "homepage": "https://github.com/yourusername/portfolio-da-website#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "prettier": "^2.8.8"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "assets/",
+    "README.md"
+  ],
+  "directories": {
+    "assets": "assets"
+  },
+  "config": {
+    "port": 8000
+  }
+}
